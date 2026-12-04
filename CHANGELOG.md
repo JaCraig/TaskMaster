@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/TaskMaster/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([01caf82](https://www.github.com/JaCraig/TaskMaster/commit/01caf82e1c98dfbc3735d61cc9fe8d5133067524))
+
+### Other
+
+* Merge pull request #371 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([50c4b5d](https://www.github.com/JaCraig/TaskMaster/commit/50c4b5d6195300e3dacc24d4dedb1038aed0c869))
+* Change Dependabot workflow trigger to pull_request ([2707b92](https://www.github.com/JaCraig/TaskMaster/commit/2707b92e7393ebe0da7b81df66f2b15b8fedff1d))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/TaskMaster/releases/tag/v6.0.0) (2026-11-15)
 
